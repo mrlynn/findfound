@@ -1,0 +1,20 @@
+{
+  "name": "findfound",
+  "version": "1.0.0",
+  "description": "Enhanced find-in-page functionality with floating arrows and modern interface for Chrome",
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/findfound.git"
+  },
+  "keywords": [
+    "chrome-extension",
+    "search",
+    "find-in-page",
+    "text-highlighting"
+  ],
+  "scripts": {
+    "package": "zip -r findfound.zip . -x '*.git*' -x '*.DS_Store' -x 'node_modules/*' -x '*.zip'"
+  }
+}
